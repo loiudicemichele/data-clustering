@@ -1,0 +1,150 @@
+
+<androidx.core.widget.NestedScrollView  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:background="@color/background_primary"
+    android:paddingHorizontal="16dp"
+    android:paddingTop="24dp">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/settings_frag_tv"
+            android:textColor="@color/primary_gradient_start"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+    <ImageButton
+        android:id="@+id/btn_back_settings"
+        android:layout_width="36sp"
+        android:layout_height="36sp"
+        android:background="@drawable/circle_back_arrow"
+        android:src="@drawable/arrow_back_24"
+
+        app:layout_constraintBottom_toBottomOf="@+id/textView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/textView" />
+
+    <TextView
+        android:id="@+id/tvIpv4"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:text="@string/ip_address_tv"
+        android:textColor="@color/primary_gradient_end"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+        <EditText
+            android:id="@+id/etIpv4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:backgroundTint="@android:color/white"
+            android:digits="0123456789."
+            android:hint="@string/ip_example_et"
+            android:textAlignment="center"
+            android:imeOptions="actionDone"
+            android:inputType="number|numberDecimal"
+            android:maxLength="15"
+            android:textColor="@android:color/white"
+            android:textColorHint="#AAAAAA"
+            android:textSize="24sp"
+            app:layout_constraintBottom_toBottomOf="@+id/ip_icon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/ip_icon"
+            app:layout_constraintTop_toTopOf="@+id/ip_icon"
+            app:layout_constraintVertical_bias="0.0" />
+
+    <ImageView
+        android:id="@+id/ip_icon"
+        android:layout_width="65dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvIpv4"
+        app:srcCompat="@drawable/ic_ipv4"
+        app:tint="@android:color/white" />
+
+    <TextView
+        android:id="@+id/tvPort"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:text="@string/port_tv"
+        android:textColor="@color/primary_gradient_end"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ip_icon" />
+
+    <ImageView
+        android:id="@+id/port_icon"
+        android:layout_width="65dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvPort"
+        app:srcCompat="@drawable/ic_port_foreground"
+        app:tint="@android:color/white" />
+
+    <EditText
+        android:id="@+id/etPort"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:backgroundTint="@android:color/white"
+        android:hint="@string/port_hint"
+        android:imeOptions="actionDone"
+        android:inputType="number|numberDecimal"
+        android:maxLength="5"
+        android:textColor="@android:color/white"
+        android:textColorHint="#AAAAAA"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="@+id/port_icon"
+        app:layout_constraintStart_toEndOf="@+id/port_icon"
+        app:layout_constraintTop_toTopOf="@+id/port_icon" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_save_settings"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="48dp"
+        android:background="@drawable/button_gradient"
+        android:stateListAnimator="@animator/button_elevation"
+        android:text="@string/save_button_text"
+        android:textColor="@color/button_text"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:cornerRadius="16dp"
+        app:elevation="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/etPort" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

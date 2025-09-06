@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clustering</string>
+    <string name="welcome_to">Bevenuto nell\'</string>
+    <string name="clustering_application">Applicazione di Clustering</string>
+    <string name="app_description">Questa applicazione di permette di clusterizzare dati memorizzati in tabelle memorizzate su database!</string>
+    <string name="settings">Impostazioni</string>
+    <string name="settings_desc">Modifica i parametri di connessione al server</string>
+    <string name="start_clustering">Esegui il Clustering</string>
+    <string name="top_menu_text"><font color="#8B5CF6">Scegli</font> una delle seguenti operazioni</string>
+    <string name="settings_frag_tv">Impostazioni</string>
+    <string name="ip_address_tv">IPv4</string>
+    <string name="ip_example_et">xxx.xxx.xxx.xxx</string>
+    <string name="port_tv">Porta</string>
+    <string name="port_hint">xxxx</string>
+    <string name="save_button_text">Salva</string>
+    <string name="table_name_text">Nome Tabella</string>
+    <string name="radius_text">Raggio</string>
+    <string name="play_tennis_text">playtennis</string>
+    <string name="radius_example">3.0</string>
+    <string name="next_text">Avanti</string>
+    <string name="insert_data_text"><font color="#8B5CF6">Inserisci</font> i seguenti dati</string>
+    <string name="number_of_cluster">Numero di cluster:</string>
+    <string name="centroid_text">Centroide:</string>
+    <string name="centroids_text">Centroidi:</string>
+    <string name="average_distance_text">Distanza Media:</string>
+    <string name="examples_text">Campioni:</string>
+    <string name="succ_connection">La connessione è avvenuta con successo!</string>
+    <string name="succ_operation">Operazione completata con successo!</string>
+    <string name="cluster_from_file_text">Clustering da file</string>
+    <string name="cluster_from_db_text">Clustering da DB</string>
+    <string name="waiting_connection">Aspettando per la connessione . . .</string>
+    <string name="ip_set">L\'ip è stato impostato a:</string>
+    <string name="port_set">La porta è stata impostata a:</string>
+    <string name="not_valid_port_number">L\'inidirzzo di porta non è valido!</string>
+    <string name="not_a_valid_ip">L\'indirizzo ip non è valido!</string>
+    <string name="ip_field_not_empty">L\'indirizzo ip non può essere vuoto!</string>
+    <string name="error">Errore</string>
+    <string name="ok">Ok</string>
+    <string name="distance_text">distanza</string>
+    <string name="valid_table_name">Inserisci un nome di tabella valido!</string>
+    <string name="must_have_value_radius">Il campo del raggio deve avere un valore!</string>
+    <string name="application_error">l\'applicazione non ha potuto continuare a funzionare!</string>
+    <string name="no_settings_saved">Nessuna impostazione è stata precedentemente salvata. Andare nelle impostazioni</string>
+    <string name="home_nav_text">Home</string>
+    <string name="data_nav_text">Dati</string>
+    <string name="result_nav_text">Risultati</string>
+    <string name="must_be_double">Il valore deve essere un numero!</string>
+</resources>

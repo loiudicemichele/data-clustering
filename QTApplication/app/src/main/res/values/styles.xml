@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DialogButton" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/primary_gradient_start</item>
+    </style>
+    <style name="AlertDialogTheme" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <!-- Sfondo della finestra -->
+        <item name="android:background">@drawable/gradient_background</item>
+        <!-- Colore del titolo -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <!-- Colore del messaggio -->
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <!-- Stile dei bottoni -->
+        <item name="buttonBarPositiveButtonStyle">@style/DialogButton</item>
+    </style>
+
+    <style name="BottomNavigationItemStyle" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemTextColor">@color/text_primary</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="itemBackground">@drawable/nav_item_rounded_background</item>
+        <item name="android:textStyle">bold</item>
+        <item name="itemTextAppearanceActive">@drawable/nav_item_background</item>
+        <item name="itemTextAppearanceInactive">@style/BottomNavigationInactiveText</item>
+        <item name="itemRippleColor">@color/primary_gradient_start</item>
+    </style>
+
+    <style name="BottomNavigationActiveText">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="BottomNavigationInactiveText">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+</resources>

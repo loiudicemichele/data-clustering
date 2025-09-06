@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_gradient_start">#A855F7</color>
+    <color name="primary_gradient_end">#C084FC</color>
+    <color name="primary_glow">#E879F9</color>
+
+    <!-- Background Colors -->
+    <color name="background_primary">#1A1B23</color>
+    <color name="background_secondary">#1F2937</color>
+    <color name="card_background">#252836</color>
+
+    <color name="background_dark_primary">#0f1014</color>
+    <color name="background_dark_secondary">#191b21</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#F9FAFB</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="button_text">#1A1B23</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_blue">#3B82F6</color>
+    <color name="accent_purple">#8B5CF6</color>
+
+    <!-- Status Bar -->
+    <color name="status_bar">#111827</color>
+
+    <!-- Transparent Colors -->
+    <color name="overlay_dark">#80000000</color>
+    <color name="glow_purple">#4DA855F7</color>
+    <color name="glow_blue">#4D3B82F6</color>
+
+    <!-- Table cells  -->
+    <color name="row_1">#8B45C8</color>
+    <color name="row_2">#E6914FAB</color>
+    <color name="row_header">#8B5CF6</color>
+
+    <color name="transparent">#00FFFFFF</color>
+
+    <color name="toast_waiting_background">#707070</color>
+</resources>

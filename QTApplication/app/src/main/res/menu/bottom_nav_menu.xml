@@ -1,0 +1,19 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_main"
+        android:icon="@drawable/ic_home"
+        android:title="@string/home_nav_text"
+        android:visible="true"/>
+
+    <item
+        android:id="@+id/nav_data"
+        android:icon="@drawable/ic_database"
+        android:title="@string/data_nav_text"
+        android:visible="false"/>
+
+    <item
+        android:id="@+id/nav_result"
+        android:icon="@drawable/ic_result"
+        android:title="@string/result_nav_text"
+        android:visible="false"/>
+</menu>
